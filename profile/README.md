@@ -6,29 +6,35 @@
 
 <h1 align="center">Erynoa</h1>
 
-<p align="center"><strong>Software and systems for real operations.</strong></p>
-
-<p align="center">Engineering company · Est. 2025 · Germany</p>
+<p align="center">
+  <strong>Software and systems for real operations.</strong><br />
+  <sub>Engineering company · Est. 2025 · Germany</sub>
+</p>
 
 <p align="center">
-  <a href="https://erynoa.com"><img src="https://img.shields.io/badge/erynoa.com-0B0F14?style=for-the-badge&labelColor=1e293b" alt="Website" /></a>
-  <a href="mailto:contact@erynoa.com"><img src="https://img.shields.io/badge/contact%40erynoa.com-0B0F14?style=for-the-badge&labelColor=1e293b" alt="Contact" /></a>
-  <a href="https://x.com/ErynoaGroup"><img src="https://img.shields.io/badge/@ErynoaGroup-0B0F14?style=for-the-badge&logo=x&logoColor=white&labelColor=1e293b" alt="X" /></a>
+  <a href="https://www.erynoa.com"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://www.erynoa.com/news"><b>News</b></a> &nbsp;·&nbsp;
+  <a href="https://www.erynoa.com/releases"><b>Releases</b></a> &nbsp;·&nbsp;
+  <a href="https://x.com/ErynoaGroup"><b>X</b></a> &nbsp;·&nbsp;
+  <a href="mailto:contact@erynoa.com"><b>Contact</b></a>
 </p>
 
 ---
 
-<h3 align="center">Focus</h3>
+## What we do
 
-<table>
-  <tr>
-    <td width="33%" align="center"><strong>Build</strong><br /><sub>Working software for production — not decks and demos.</sub></td>
-    <td width="33%" align="center"><strong>Operate</strong><br /><sub>Clear runbooks, boring reliability, things you can maintain.</sub></td>
-    <td width="33%" align="center"><strong>Own the stack</strong><br /><sub>Prefer systems you can inspect, change, and run yourself.</sub></td>
-  </tr>
-</table>
+We design, build, and operate software for day-to-day operations: platforms, internal tooling, and system integrations.
 
-<p align="center">
-We design and ship software used in day-to-day operations — platforms, tooling, and integrations.<br />
-Most repositories here stay private. This page is the public contact surface of the group, not a product catalogue.
-</p>
+## Principles
+
+| | |
+|---|---|
+| **Build** | Production software, not slide decks or demos. |
+| **Operate** | Documented runbooks and predictable reliability. Systems a team can maintain. |
+| **Own the stack** | Infrastructure and code that can be inspected, changed, and run in-house. |
+
+## Updates
+
+Most of our repositories are private. Announcements and releases are published on [News](https://www.erynoa.com/news) and [Releases](https://www.erynoa.com/releases).
+
+For inquiries: [contact@erynoa.com](mailto:contact@erynoa.com)
