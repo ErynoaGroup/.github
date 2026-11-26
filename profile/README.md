@@ -21,18 +21,6 @@
 
 ---
 
-## What we do
-
-We design, build, and operate software for day-to-day operations: platforms, internal tooling, and system integrations.
-
-## Principles
-
-| | |
-|---|---|
-| **Build** | Production software, not slide decks or demos. |
-| **Operate** | Documented runbooks and predictable reliability. Systems a team can maintain. |
-| **Own the stack** | Infrastructure and code that can be inspected, changed, and run in-house. |
-
 ## Updates
 
 Most of our repositories are private. Announcements and releases are published on [News](https://www.erynoa.com/news) and [Releases](https://www.erynoa.com/releases).
